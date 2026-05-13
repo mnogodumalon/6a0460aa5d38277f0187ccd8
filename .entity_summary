@@ -1,0 +1,1 @@
+- Nachricht (nachricht): datum[date/date], veroeffentlichen[bool], nachricht_text[string/textarea]
